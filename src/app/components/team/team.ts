@@ -19,7 +19,7 @@ export class Team {
   equipo: MiembroEquipo[] = [
     { nombre: 'Javier Rios', foto: 'javier.jpg' },
     { nombre: 'Alan Benitez', foto: 'alan.jpg' },
-    { nombre: 'Lautaro Sarasa', foto: 'lauti.jpg' }
+    { nombre: 'Lautaro', foto: 'lauti.jpg' }
   ];
 
   sacarTurno(miembro: MiembroEquipo): void {

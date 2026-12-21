@@ -632,8 +632,20 @@ button:focus-visible {
 }
 
 @media (max-width: 480px) {
+  .topbar {
+    display: none;
+  }
+
   .container {
     padding: 0 20px;
+  }
+
+  .header {
+    height: 66px;
+  }
+
+  .header-wrapper.is-scrolled .header {
+    height: 62px;
   }
 
   .header__brand {

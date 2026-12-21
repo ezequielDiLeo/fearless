@@ -53,6 +53,7 @@
       <!-- BRAND -->
       <a
         routerLink="/home"
+        fragment="inicio"
         class="header__brand"
         aria-label="Fearless Salon - Inicio">
 
@@ -67,25 +68,25 @@
         <ul class="nav-list">
 
           <li>
-            <a href="#inicio" class="nav-list__link">
+            <a routerLink="/home" fragment="inicio" class="nav-list__link">
               Inicio
             </a>
           </li>
 
           <li>
-            <a href="#equipo" class="nav-list__link">
-              Equipo
-            </a>
-          </li>
-
-          <li>
-            <a href="#nosotros" class="nav-list__link">
+            <a routerLink="/home" fragment="nosotros" class="nav-list__link">
               Nosotros
             </a>
           </li>
 
           <li>
-            <a href="#contacto" class="nav-list__link">
+            <a routerLink="/home" fragment="equipo" class="nav-list__link">
+              Equipo
+            </a>
+          </li>
+
+          <li>
+            <a routerLink="/home" fragment="contacto" class="nav-list__link">
               Contacto
             </a>
           </li>
@@ -161,28 +162,28 @@
     <ul class="mobile-menu__list">
 
       <li>
-        <a href="#inicio" (click)="closeMenu()" class="mobile-menu__link">
+        <a routerLink="/home" fragment="inicio" (click)="closeMenu()" class="mobile-menu__link">
           <span>01</span>
           Inicio
         </a>
       </li>
 
       <li>
-        <a href="#equipo" (click)="closeMenu()" class="mobile-menu__link">
+        <a routerLink="/home" fragment="equipo" (click)="closeMenu()" class="mobile-menu__link">
           <span>02</span>
           Equipo
         </a>
       </li>
 
       <li>
-        <a href="#nosotros" (click)="closeMenu()" class="mobile-menu__link">
+        <a routerLink="/home" fragment="nosotros" (click)="closeMenu()" class="mobile-menu__link">
           <span>03</span>
           Nosotros
         </a>
       </li>
 
       <li>
-        <a href="#contacto" (click)="closeMenu()" class="mobile-menu__link">
+        <a routerLink="/home" fragment="contacto" (click)="closeMenu()" class="mobile-menu__link">
           <span>04</span>
           Contacto
         </a>

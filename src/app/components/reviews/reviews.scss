@@ -218,7 +218,7 @@
   font-weight: 700;
   letter-spacing: 1.5px;
 
-  span {
+  .arrow-icon {
     margin-left: 5px;
     font-size: 13px;
   }
@@ -517,7 +517,7 @@
   font-weight: 700;
   letter-spacing: 1.5px;
 
-  span:last-child {
+  .arrow-icon {
     font-size: 17px;
   }
 
@@ -686,6 +686,7 @@
   }
 
   .location-link {
+    min-height: 44px;
     margin-top: 17px;
   }
 

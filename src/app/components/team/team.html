@@ -68,7 +68,9 @@
             [attr.aria-label]="'Reservar un turno con ' + miembro.nombre"
           >
             <span>RESERVAR CON {{ miembro.nombre | uppercase }}</span>
-            <span class="team-booking-arrow">↗</span>
+            <svg class="team-booking-arrow arrow-icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
+            </svg>
           </button>
 
         </div>
